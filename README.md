@@ -17,5 +17,6 @@ Under the Hood (Excel Architecture)
 • Linked Pivot Tables & Charts: Built dynamic Pivot Tables powering the combo chart, waterfall chart, donut breakdown, filled map, and horizontal bar rankings.
 • Interactive Slicers: Connected unified slicers across 3 customer segments, 4 regions, and 4 years for real-time cross-filtering across every visual and KPI card.
 ## Executive Dashboard Overview
-![US Retail Sales & Profitability Dashboard](<img width="1138" height="687" alt="Screenshot 2026-12-11 174723" src="https://github.com/user-attachments/assets/4d2b7bb3-ace7-49fd-bffd-3a761340174d" />
+![US Retail Sales & Profitability Dashboard]
+(<img width="1138" height="687" alt="Screenshot 2026-12-11 174723" src="https://github.com/user-attachments/assets/4d2b7bb3-ace7-49fd-bffd-3a761340174d" />
 )
